@@ -1,0 +1,8 @@
+# GitHub directory and development files
+.github/
+
+# macOS system files
+.DS_Store
+
+# Development files
+caps-lock-icon.svg
